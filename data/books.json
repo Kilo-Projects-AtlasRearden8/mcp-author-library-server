@@ -1,0 +1,38 @@
+[
+  {
+    "id": "the-massive-ai-manual",
+    "title": "The Massive AI Manual",
+    "author": "Dylan Asdale",
+    "series": "AI Like a Friend",
+    "series_order": 1,
+    "blurb": "AI explained in plain English, step by step, never condescending. A beginner-friendly manual for everyday AI tools, written by a registered nurse turned AI author.",
+    "formats": ["ebook", "paperback"],
+    "keywords": ["AI", "artificial intelligence", "beginner AI", "plain English AI"],
+    "published": "2026",
+    "platforms": ["KDP"]
+  },
+  {
+    "id": "ai-agents-beginners-guide",
+    "title": "AI Agents for Beginners",
+    "author": "Dylan Asdale",
+    "series": "AI Like a Friend",
+    "series_order": 2,
+    "blurb": "A plain-English introduction to AI agents: what they are, how they work, and how to build simple ones without prior coding experience.",
+    "formats": ["ebook", "paperback"],
+    "keywords": ["AI agents", "automation", "beginner", "MCP"],
+    "published": "2026",
+    "platforms": ["KDP"]
+  },
+  {
+    "id": "local-ai-handbook",
+    "title": "The Local AI Handbook",
+    "author": "Dylan Asdale",
+    "series": null,
+    "series_order": null,
+    "blurb": "Run AI models on your own computer. Private, offline, local-first AI for beginners who want to keep their data at home.",
+    "formats": ["ebook", "paperback"],
+    "keywords": ["local AI", "LLM", "privacy", "offline"],
+    "published": "2026",
+    "platforms": ["KDP"]
+  }
+]

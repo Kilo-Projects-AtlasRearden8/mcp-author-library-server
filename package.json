@@ -1,0 +1,17 @@
+{
+  "name": "mcp-author-library-server",
+  "version": "1.0.0",
+  "description": "Local-first MCP server that catalogs an author's books, series, blurbs, and keywords for AI assistants via stdio. Local JSON storage, no API keys.",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-author-library-server": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
